@@ -32,6 +32,8 @@ open. Grounding the agent in the real TOM surface — not the model's memory —
 class of error. This is the same idea as its sibling references
 `dax-for-agents`, `powerquery-m-for-agents` and `spark-for-agents`.
 
+**Did this help you?** Tell me what worked and what did not: [open an issue](https://github.com/CSalcedoDataBI/tmdl-for-agents/issues/new/choose). Spanish is welcome too.
+
 ## License
 
 [MIT](LICENSE).
